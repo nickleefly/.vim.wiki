@@ -53,6 +53,9 @@ Press + to expand the visual selection and _ to shrink it
 * vim Surround
 `cs` `cst` `ds` `dst` `ysiw` `yssb` or `yss)`
 
+* Node.vim
+
+`qf`
 ## Snippets
 
 * `c` console.log
