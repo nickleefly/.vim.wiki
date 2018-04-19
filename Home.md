@@ -2,10 +2,10 @@ Welcome to the .vim wiki!
 
 h2. Shortcuts
 
-`let mapleader=","` leader is `,`
-`<Leader>pres` presentation
-`<Leader>pref` coding
-`gcc` comment out code/uncomment code
+* `let mapleader=","` leader is `,`
+* `<Leader>pres` presentation
+* `<Leader>pref` coding
+* `gcc` comment out code/uncomment code
 
 ```
 map <Leader>z :ZoomWin<CR>
