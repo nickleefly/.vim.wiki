@@ -30,7 +30,7 @@ nmap <Leader>t :CtrlPTag<CR>
 
 h2. Snippets
 
-`c` console.log
-`ce` console.error
-`fi` for loop `for (var ${1:i} = 0; $1 < ${2:array}.length; $1++)`
-`r` require `var ${1:var} = require('${2:module}')${3};`
+* `c` console.log
+* `ce` console.error
+* `fi` for loop `for (var ${1:i} = 0;  < ${2:array}.length; ++)`
+* `r` require `var ${1:var} = require('${2:module}')${3};`
