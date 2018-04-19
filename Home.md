@@ -1,6 +1,7 @@
 Welcome to the .vim wiki!
 
 h2. Shortcuts
+
 `let mapleader=","` leader is `,`
 `<Leader>pres` presentation
 `<Leader>pref` coding
