@@ -70,6 +70,10 @@ https://github.com/tpope/vim-fugitive/blob/master/doc/fugitive.txt
 
 `<c-y>,`
 
+* unimpaired
+
+https://github.com/tpope/vim-unimpaired/blob/master/doc/unimpaired.txt
+
 ## Snippets
 
 * `c` console.log
