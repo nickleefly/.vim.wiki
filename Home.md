@@ -16,10 +16,11 @@ map <Leader>rc :e ~/.vimrc<CR>
 " split
 nnoremap <leader>h :split<enter>
 nnoremap <leader>v :vsplit<enter>
-
-" Open/close tagbar with \b
-nmap <silent> <leader>tb :TagbarToggle<CR>
 ```
+
+* Open/close tagbar with
+`nmap <silent> <leader>tb :TagbarToggle<CR>`
+
 * CtrlP
 ```
 nmap <Leader>r :CtrlPMRU<CR>
@@ -30,6 +31,23 @@ nmap <Leader>t :CtrlPTag<CR>
 ```
 * Undotree
 `nnoremap U :UndotreeToggle<cr>`
+
+* FZF
+```
+nmap <leader><tab> <plug>(fzf-maps-n)
+xmap <leader><tab> <plug>(fzf-maps-x)
+omap <leader><tab> <plug>(fzf-maps-o)
+
+" Insert mode completion=
+imap <c-x><c-k> <plug>(fzf-complete-word)
+imap <c-x><c-f> <plug>(fzf-complete-path)
+imap <c-x><c-j> <plug>(fzf-complete-file-ag)
+imap <c-x><c-l> <plug>(fzf-complete-line)
+```
+* Expand region
+
+Press + to expand the visual selection and _ to shrink it
+
 
 h2. Snippets
 
