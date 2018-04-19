@@ -6,7 +6,7 @@ h2. Shortcuts
 * `<Leader>pres` presentation
 * `<Leader>pref` coding
 * `gcc` comment out code/uncomment code
-
+* Leader key map
 ```
 map <Leader>z :ZoomWin<CR>
 
@@ -20,6 +20,7 @@ nnoremap <leader>v :vsplit<enter>
 " Open/close tagbar with \b
 nmap <silent> <leader>tb :TagbarToggle<CR>
 ```
+* CtrlP
 ```
 nmap <Leader>r :CtrlPMRU<CR>
 nmap <Leader>b :CtrlPBuffer<CR>
@@ -27,6 +28,8 @@ nmap <Leader>f :CtrlP<CR>
 nmap <Leader>l :CtrlPLine<CR>
 nmap <Leader>t :CtrlPTag<CR>
 ```
+* Undotree
+`nnoremap U :UndotreeToggle<cr>`
 
 h2. Snippets
 
