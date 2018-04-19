@@ -1,11 +1,11 @@
-#emacs 
+## emacs 
 http://mally.stanford.edu/~sr/computing/emacs.html
 http://web.physics.ucsb.edu/~pcs/apps/editors/emacs-basics.html
 http://www.ast.cam.ac.uk/~vasily/idl/emacs_commands_list.html
 https://www.cs.duke.edu/courses/fall00/cps100/emacs.html
 http://orgmode.org/worg/org-tutorials/org4beginners.html
 
-
+```
 C-x C-c quit
 C-g      cancel
 M-x     execute command
@@ -13,9 +13,9 @@ C-h ?   help
 C-h t   tutorial
 C-h f   display docs for given function
 C-z      suspends Emacs
+```
 
-
-
+```
 C-f	    Move forward one character
 C-b	    Move backward one character
 M-f	    Move forward one word
@@ -24,14 +24,17 @@ C-p	    Move to previous line
 C-n	    Move to next line
 C-a	    Move to beginning of line
 C-e	    Move to end of line
-
+```
+```
 C-u number + your command  execute your command number times
 
 M-0 C-k or C-u 0 C-k   delete a line backwards
 C-x C-u                            invoke disable command uppercase a region
 BACKSPACE                   Delete the character before point, or the region if it is active (delete-backward-char).
 Delete                              Delete the character after point, or the region if it is active (delete-forward-char).
+```
 
+```
 C-d              Delete the character after point (delete-char).
 C-k              Kill to the end of the line (kill-line).
 M-d             Kill forward to the end of the next word (kill-word).
@@ -40,8 +43,9 @@ C-x DEL     delete to the beginning of the line
 M-^              To join a line with the previous
 C-u M-^      To delete the newline at the end of the current line
 C-x C-o       Delete blank lines around the current line
+```
 
-
+```
 C /, C _ or C-x u      Undo
 C-h c, C-h k and C-h K      work for any sort of key sequences
 C-h w            where is
@@ -65,3 +69,4 @@ C-x o             switch cursor to other window
 M-%              ask before replacing
 M-x replace-string     replace all occurrences of OLD STRING with NEW STRING
 M-g g + line number           go to line
+```
