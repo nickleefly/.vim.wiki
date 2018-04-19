@@ -64,6 +64,7 @@ https://github.com/tpope/vim-fugitive/blob/master/doc/fugitive.txt
 * Vim-sneak
 
 `s{char}{char}` `S{char}{char}` `ysz{char}{char}]` `3dz{char}{char}` `gUz{char}{char}`
+`<bs>` previous match
 
 * Emmet
 
