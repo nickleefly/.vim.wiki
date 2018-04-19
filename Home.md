@@ -1,6 +1,6 @@
 Welcome to the .vim wiki!
 
-h2. Shortcuts
+## Shortcuts
 
 * `let mapleader=","` leader is `,`
 * `<Leader>pres` presentation
@@ -50,8 +50,10 @@ imap <c-x><c-l> <plug>(fzf-complete-line)
 
 Press + to expand the visual selection and _ to shrink it
 
+* vim Surround
+`cs` `cst` `ds` `dst` `ysiw` `yssb` or `yss)`
 
-h2. Snippets
+## Snippets
 
 * `c` console.log
 * `ce` console.error
