@@ -56,6 +56,9 @@ Press + to expand the visual selection and _ to shrink it
 * Node.vim
 
 `qf`
+
+* vim-fugitive
+https://github.com/tpope/vim-fugitive/blob/master/doc/fugitive.txt
 ## Snippets
 
 * `c` console.log
