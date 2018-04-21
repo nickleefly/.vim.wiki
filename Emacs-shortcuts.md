@@ -1,9 +1,9 @@
 ## emacs 
-http://mally.stanford.edu/~sr/computing/emacs.html
-http://web.physics.ucsb.edu/~pcs/apps/editors/emacs-basics.html
-http://www.ast.cam.ac.uk/~vasily/idl/emacs_commands_list.html
-https://www.cs.duke.edu/courses/fall00/cps100/emacs.html
-http://orgmode.org/worg/org-tutorials/org4beginners.html
+* http://mally.stanford.edu/~sr/computing/emacs.html
+* http://web.physics.ucsb.edu/~pcs/apps/editors/emacs-basics.html
+* http://www.ast.cam.ac.uk/~vasily/idl/emacs_commands_list.html
+* https://www.cs.duke.edu/courses/fall00/cps100/emacs.html
+* http://orgmode.org/worg/org-tutorials/org4beginners.html
 
 ```
 C-x C-c quit
