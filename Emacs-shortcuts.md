@@ -7,7 +7,7 @@
 
 ```
 C-x C-c quit
-C-g      cancel
+C-g     cancel
 M-x     execute command
 C-h ?   help
 C-h t   tutorial
