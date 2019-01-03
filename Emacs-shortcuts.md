@@ -4,6 +4,7 @@
 * http://www.ast.cam.ac.uk/~vasily/idl/emacs_commands_list.html
 * https://www.cs.duke.edu/courses/fall00/cps100/emacs.html
 * http://orgmode.org/worg/org-tutorials/org4beginners.html
+* https://ccrma.stanford.edu/guides/package/emacs/emacs.html
 
 ```
 C-x C-c quit
