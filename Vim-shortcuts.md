@@ -69,7 +69,6 @@ Press + to expand the visual selection and _ to shrink it
 `cs` `cst` `ds` `dst` `ysiw` `yssb` or `yss)`
 
 * Node.vim
-
 `qf`
 
 * vim-fugitive
