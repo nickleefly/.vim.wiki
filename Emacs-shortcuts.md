@@ -55,7 +55,7 @@ C-x C-f                 Find file
 C-x C-s                 Save file
 C-x s                   Save some buffers
 C-x C-b         List buffers
-C-x b           witch buffer
+C-x b           which buffer
 C-x C-c         Quit Emacs
 C-x 1           Delete all but one window
 C-x u           Undo
