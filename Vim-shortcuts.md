@@ -4,17 +4,17 @@ Welcome to the .vim wiki!
 
 ### vim builtin
 
-`zz` - move current line to the middle of the screen
-(Careful with `zz`, if you happen to have Caps Lock on accidentally, you will save and exit vim!)
-`zt` - move current line to the top of the screen
-`zb` - move current line to the bottom of the screen
-`Ctrl-y` Moves screen up one line
-`Ctrl-e` Moves screen down one line
-`Ctrl-u` Moves cursor & screen up ½ page
-`Ctrl-d` Moves cursor & screen down ½ page
-`Ctrl-b` Moves screen up one page, cursor to last line
-`Ctrl-f` Moves screen down one page, cursor to first line
-`Ctrl+o` and `Ctrl+i`, for jumping back and forward
+* `zz` - move current line to the middle of the screen
+* (Careful with `zz`, if you happen to have Caps Lock on accidentally, you will save and exit vim!)
+* `zt` - move current line to the top of the screen
+* `zb` - move current line to the bottom of the screen
+* `Ctrl-y` Moves screen up one line
+* `Ctrl-e` Moves screen down one line
+* `Ctrl-u` Moves cursor & screen up ½ page
+* `Ctrl-d` Moves cursor & screen down ½ page
+* `Ctrl-b` Moves screen up one page, cursor to last line
+* `Ctrl-f` Moves screen down one page, cursor to first line
+* `Ctrl+o` and `Ctrl+i`, for jumping back and forward
 
 ### Plugins
 * `let mapleader=","` leader is `,`
