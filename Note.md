@@ -1,0 +1,1 @@
+* https://github.com/jackMort/ChatGPT.nvim
