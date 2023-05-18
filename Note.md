@@ -5,6 +5,7 @@
 ## folding
 
 * https://github.com/pseewald/vim-anyfold
+* https://vim.fandom.com/wiki/Folding#Opening_and_closing_folds
 
 ```
 zf#j creates a fold from the cursor down # lines.
